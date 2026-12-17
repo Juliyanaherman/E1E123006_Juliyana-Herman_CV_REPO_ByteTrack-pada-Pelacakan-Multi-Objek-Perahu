@@ -1,0 +1,7 @@
+@"
+.venv/
+__pycache__/
+*.pyc
+data/
+*.pt
+"@ | Out-File -Encoding ascii .gitignore
